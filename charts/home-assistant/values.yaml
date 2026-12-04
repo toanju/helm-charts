@@ -6,7 +6,7 @@ image:
   repository: ghcr.io/home-assistant/home-assistant
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: ""
+  tag: "@sha256:c9919da0a62f34530d1c640e15c4ec145e86360e22c30d6c55fb59304824f6b6"
 
 imagePullSecrets: []
 nameOverride: ""
