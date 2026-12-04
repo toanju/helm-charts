@@ -4,7 +4,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/toanju/ha-proxy
   # Overrides the image tag. Defaults to the chart's appVersion when empty.
-  tag: ""
+  tag: "@sha256:79cd902175d4d6d032e930c435a82f7efaa7437c8f76719f71099c8c3e56b5dd"
   pullPolicy: IfNotPresent
 
 # Reference to an existing Secret that holds the HA long-lived access token.
