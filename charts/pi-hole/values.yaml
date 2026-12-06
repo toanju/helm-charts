@@ -6,7 +6,7 @@ image:
   repository: ghcr.io/pi-hole/pihole
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: ""
+  tag: "@sha256:66c798d79a95c2691f280329c3611dba1746117c61c9f331907ca35a06a52778"
 
 imagePullSecrets: []
 nameOverride: ""

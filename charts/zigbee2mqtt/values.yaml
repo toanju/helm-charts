@@ -6,7 +6,7 @@ image:
   repository: ghcr.io/koenkk/zigbee2mqtt
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: ""
+  tag: "@sha256:c8148d9f81561af71078b4d74515911748366c32ca6e8a722923b6d2e53ec76a"
 
 imagePullSecrets: []
 nameOverride: ""
