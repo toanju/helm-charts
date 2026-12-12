@@ -11,7 +11,7 @@ sources:
 type: application
 version: 0.7.2
 # renovate: datasource=docker depName=ghcr.io/toanju/ha-proxy
-appVersion: "v0.7.3"
+appVersion: "v0.7.4"
 keywords:
   - home-assistant
   - proxy
